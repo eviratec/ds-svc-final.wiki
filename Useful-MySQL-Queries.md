@@ -1,4 +1,4 @@
-## Get `ResourceOwnerId` and `ResourceUri` for `apps`
+### Get `ResourceOwnerId` and `ResourceUri` for `apps`
 
 ```mysql
 SELECT 
