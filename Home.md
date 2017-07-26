@@ -1,3 +1,5 @@
 Welcome to the ds-svc-final wiki!
 
-[[Useful MySQL Queries]]
+### Tips
+
+- [[Useful MySQL Queries]]
